@@ -23,4 +23,4 @@ jobs:
           node-version: 24
 
       - name: Check the theme is up to date and meets its contrast targets 🎨
-        run: node build.mjs --check
+        run: node scripts/build.mjs --check

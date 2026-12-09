@@ -1,17 +1,17 @@
 // Builds themes/pitaya-smoothie.json from palette.generated.json (colours) and theme.mjs (where they go).
 //
-//   node build.mjs          write the theme file
-//   node build.mjs --check  fail if the theme file is out of date
+//   node scripts/build.mjs          write the theme file
+//   node scripts/build.mjs --check  fail if the theme file is out of date
 //
 // Both fail if a contrast target is missed.
 
 import { readFileSync, writeFileSync } from "node:fs";
-import * as theme from "./theme.mjs";
+import * as theme from "../theme.mjs";
 
-const OUTPUT = new URL("themes/pitaya-smoothie.json", import.meta.url);
+const OUTPUT = new URL("../themes/pitaya-smoothie.json", import.meta.url);
 const ANSI = ["black", "red", "green", "yellow", "blue", "magenta", "cyan", "white"];
 
-const { variants } = JSON.parse(readFileSync(new URL("palette.generated.json", import.meta.url), "utf8"));
+const { variants } = JSON.parse(readFileSync(new URL("../palette.generated.json", import.meta.url), "utf8"));
 
 // "surface1 80%" -> "#392B70CC"
 function colourIn({ neutrals, accents, semantic, editor }) {
@@ -142,7 +142,7 @@ if (!process.argv.includes("--check")) {
   writeFileSync(OUTPUT, content);
   console.log("Wrote themes/pitaya-smoothie.json");
 } else if (readFileSync(OUTPUT, "utf8") !== content) {
-  problems.push('themes/pitaya-smoothie.json is out of date: run "node build.mjs"');
+  problems.push('themes/pitaya-smoothie.json is out of date: run "node scripts/build.mjs"');
 }
 
 for (const problem of problems) console.error(`✕ ${problem}`);

@@ -28,8 +28,8 @@ You need Node.js. There are no dependencies to install.
   [style guide](https://github.com/trallard/pitaya_smoothie/blob/main/docs/style-guide.md).
 - `themes/pitaya-smoothie.json`: generated. Do not edit it.
 
-Run `node build.mjs` after a change. It writes the themes and checks their contrast.
-`node build.mjs --check` does not write; it fails if the themes are out of date.
+Run `node scripts/build.mjs` after a change. It writes the themes and checks their contrast.
+`node scripts/build.mjs --check` does not write; it fails if the themes are out of date.
 
 To update the colours, copy `palette.generated.json` from the main repository and build again.
 
