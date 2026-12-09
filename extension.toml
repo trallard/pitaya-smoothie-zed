@@ -1,0 +1,7 @@
+id = "pitaya-smoothie"
+name = "Pitaya Smoothie"
+version = "0.1.0"
+schema_version = 1
+authors = ["Tania Allard"]
+description = "Accessible synthwave themes on deep ultraviolet: dark, soft dark, light and high contrast"
+repository = "https://github.com/trallard/pitaya-smoothie-zed"
