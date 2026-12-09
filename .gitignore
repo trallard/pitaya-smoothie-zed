@@ -1,0 +1,29 @@
+# Node
+node_modules/
+.npm/
+*.tgz
+
+# Agents: personal settings and local state only.
+# Shared files, such as AGENTS.md, CLAUDE.md and .claude/settings.json, can be committed.
+CLAUDE.local.md
+AGENTS.local.md
+AGENTS.override.md
+.claude/settings.local.json
+.claude/worktrees/
+.claude/agent-memory-local/
+
+# Secrets
+.env
+.env.*
+*.pem
+
+# Logs
+*.log
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
