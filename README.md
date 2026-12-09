@@ -11,7 +11,7 @@
 
 Each theme also comes without italics.
 
-## Install
+## 📦 Install
 
 The extension is not in the Zed registry yet. To install it from a local copy:
 
@@ -19,7 +19,7 @@ The extension is not in the Zed registry yet. To install it from a local copy:
 2. Select this folder.
 3. Run `theme selector: toggle` and pick a theme.
 
-## Development
+## 🛠️ Development
 
 You need Node.js. There are no dependencies to install.
 
@@ -33,7 +33,7 @@ Run `node build.mjs` after a change. It writes the themes and checks their contr
 
 To update the colours, copy `palette.generated.json` from the main repository and build again.
 
-## Differences from the VS Code themes
+## 🔍 Differences from the VS Code themes
 
 Zed has fewer settings than VS Code, so some parts of the style guide do not carry over.
 
@@ -49,6 +49,6 @@ Zed has fewer settings than VS Code, so some parts of the style guide do not car
 - **Function definitions** are only italic where Zed tells them apart from calls,
   such as in Python, Rust and Ruby.
 
-## Licence
+## 📄 Licence
 
 [BSD 3-Clause](./LICENSE)
