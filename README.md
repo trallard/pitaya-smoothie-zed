@@ -23,15 +23,15 @@ The extension is not in the Zed registry yet. To install it from a local copy:
 
 You need Node.js. There are no dependencies to install.
 
-- `palette.generated.json`: the colours, copied from the main repository. Do not edit it here.
-- `theme.mjs`: which colour goes where, following the
+- `src/palette.generated.json`: the colours, copied from the main repository. Do not edit it here.
+- `src/theme.mjs`: which colour goes where, following the
   [style guide](https://github.com/trallard/pitaya_smoothie/blob/main/docs/style-guide.md).
 - `themes/pitaya-smoothie.json`: generated. Do not edit it.
 
 Run `node scripts/build.mjs` after a change. It writes the themes and checks their contrast.
 `node scripts/build.mjs --check` does not write; it fails if the themes are out of date.
 
-To update the colours, copy `palette.generated.json` from the main repository and build again.
+To update the colours, copy `palette.generated.json` from the root of the main repository into `src/` and build again.
 
 ## 🔍 Differences from the VS Code themes
 

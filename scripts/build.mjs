@@ -1,4 +1,4 @@
-// Builds themes/pitaya-smoothie.json from palette.generated.json (colours) and theme.mjs (where they go).
+// Builds themes/pitaya-smoothie.json from src/palette.generated.json (colours) and src/theme.mjs (where they go).
 //
 //   node scripts/build.mjs          write the theme file
 //   node scripts/build.mjs --check  fail if the theme file is out of date
@@ -6,12 +6,12 @@
 // Both fail if a contrast target is missed.
 
 import { readFileSync, writeFileSync } from "node:fs";
-import * as theme from "../theme.mjs";
+import * as theme from "../src/theme.mjs";
 
 const OUTPUT = new URL("../themes/pitaya-smoothie.json", import.meta.url);
 const ANSI = ["black", "red", "green", "yellow", "blue", "magenta", "cyan", "white"];
 
-const { variants } = JSON.parse(readFileSync(new URL("../palette.generated.json", import.meta.url), "utf8"));
+const { variants } = JSON.parse(readFileSync(new URL("../src/palette.generated.json", import.meta.url), "utf8"));
 
 // "surface1 80%" -> "#392B70CC"
 function colourIn({ neutrals, accents, semantic, editor }) {
