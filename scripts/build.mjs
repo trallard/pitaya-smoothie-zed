@@ -62,7 +62,7 @@ function buildTheme(id, variant, italics) {
       ...Object.fromEntries(ui.map(([key, value]) => [key, colour(value)])),
       ...terminal(variant),
       players: [
-        player("hotPink", own.selection ?? theme.selection),
+        player("accent", own.selection ?? theme.selection),
         ...theme.accents.map((name) => player(name, `${name} 18%`)),
       ],
       syntax: Object.fromEntries(theme.syntax.flatMap(([value, style, captures]) =>
