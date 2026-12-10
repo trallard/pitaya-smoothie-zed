@@ -2,12 +2,13 @@
 
 [Pitaya Smoothie](https://github.com/trallard/pitaya_smoothie) themes for [Zed](https://zed.dev).
 
-| Theme            | Type                           |
-|------------------|--------------------------------|
-| Pitaya smoothie  | Dark: neon on deep ultraviolet |
-| Pitaya sorbet    | Soft dark                      |
-| Pitaya milkshake | Light                          |
-| Pitaya neon      | High contrast                  |
+| Theme              | Type                                 |
+|--------------------|--------------------------------------|
+| Pitaya smoothie    | Dark: neon on deep ultraviolet       |
+| Pitaya sorbet      | Soft dark                            |
+| Pitaya milkshake   | Light                                |
+| Pitaya neon        | High contrast                        |
+| Pitaya neon spring | High contrast, green accent, no pink |
 
 Each theme also comes without italics.
 
