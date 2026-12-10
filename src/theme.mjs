@@ -200,6 +200,9 @@ export const exceptions = {
   },
 };
 
+// High contrast with a green accent: the same borders as "hc".
+exceptions.hcSpring = exceptions.hc;
+
 // Rainbow brackets and indent guides, then the other people in a shared project
 export const accents = ["mediumPurple", "yellow", "orchid", "spring", "periwinkle", "salmon"];
 
