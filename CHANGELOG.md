@@ -14,7 +14,7 @@ palette version it was built from.
 
 ## [Unreleased]
 
-## [0.1.0] - Unreleased
+## [1.0.0] - Unreleased
 
 First release, built from the Pitaya Smoothie 3.0.0 palette.
 
@@ -28,5 +28,5 @@ First release, built from the Pitaya Smoothie 3.0.0 palette.
   and checks their contrast, and a CI job that runs it.
 - The extension id `pitaya-smoothie-theme`, as the Zed registry requires.
 
-[Unreleased]: https://github.com/trallard/pitaya-smoothie-zed/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/trallard/pitaya-smoothie-zed/releases/tag/v0.1.0
+[Unreleased]: https://github.com/trallard/pitaya-smoothie-zed/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/trallard/pitaya-smoothie-zed/releases/tag/v1.0.0

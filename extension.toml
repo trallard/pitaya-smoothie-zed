@@ -1,6 +1,6 @@
 id = "pitaya-smoothie-theme"
 name = "Pitaya Smoothie"
-version = "0.1.0"
+version = "1.0.0"
 schema_version = 1
 authors = ["Tania Allard"]
 description = "Accessible synthwave themes on deep ultraviolet: dark, soft dark, light, and high contrast with pink or green accents"
