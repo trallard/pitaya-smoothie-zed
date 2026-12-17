@@ -50,6 +50,12 @@ Zed has fewer settings than VS Code, so some parts of the style guide do not car
 - **Function definitions** are only italic where Zed tells them apart from calls,
   such as in Python, Rust and Ruby.
 
+## 🌍 Pitaya Smoothie in other places
+
+- **VS Code:** [pitaya_smoothie](https://github.com/trallard/pitaya_smoothie).
+- **Terminals** (iTerm2, Ghostty, Warp, Windows Terminal and Alacritty):
+  [pitaya-smoothie-terminals](https://github.com/trallard/pitaya-smoothie-terminals).
+
 ## 📄 Licence
 
 [BSD 3-Clause](./LICENSE)
