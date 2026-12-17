@@ -37,13 +37,13 @@ export const ui = {
   // Borders
   border: "surface1",
   "border.variant": "surface0",
-  "border.focused": "hotPink",
+  "border.focused": "accent",
   "border.selected": "success",
   "border.disabled": "surface0",
   "border.transparent": NONE,
-  "pane.focused_border": "hotPink",
+  "pane.focused_border": "accent",
   "pane_group.border": "surface0",
-  "panel.focused_border": "hotPink",
+  "panel.focused_border": "accent",
 
   // Buttons, inputs and lists. "Ghost" elements have no background until you use them.
   "element.background": "surface0",
@@ -58,7 +58,7 @@ export const ui = {
   "ghost_element.selected": "surface0",
   "ghost_element.disabled": NONE,
   "drop_target.background": "surface0 60%",
-  "drop_target.border": "hotPink",
+  "drop_target.border": "accent",
 
   // Text and icons
   text: "text",
@@ -95,15 +95,15 @@ export const ui = {
 
   // VS Code outlines these. Zed only has fills, so they are stronger than in the style guide.
   "search.match_background": "mediumPurple 16%",
-  "search.active_match_background": "hotPink 16%",
+  "search.active_match_background": "accent 16%",
   "editor.document_highlight.read_background": "overlay1 20%",
   "editor.document_highlight.write_background": "overlay1 28%",
-  "editor.document_highlight.bracket_background": "hotPink 16%",
+  "editor.document_highlight.bracket_background": "accent 16%",
 
   // Scrollbar and minimap
   "scrollbar.thumb.background": "overlay2 80%",
   "scrollbar.thumb.hover_background": "overlay2",
-  "scrollbar.thumb.active_background": "hotPink",
+  "scrollbar.thumb.active_background": "accent",
   "scrollbar.thumb.border": NONE,
   "scrollbar.track.background": NONE,
   "scrollbar.track.border": "surface0",
@@ -159,8 +159,8 @@ export const ui = {
   ...vimMode("visual_block", "yellow"),
   ...vimMode("helix_normal", "mediumPurple"),
   ...vimMode("helix_select", "yellow"),
-  "vim.yank.background": "hotPink 16%",
-  "vim.helix_jump_label.foreground": "hotPink",
+  "vim.yank.background": "accent 16%",
+  "vim.helix_jump_label.foreground": "accent",
 };
 
 export const selection = "surface1 80%";
@@ -188,7 +188,7 @@ export const exceptions = {
       "border.selected": "contrastActiveBorder",
       "pane_group.border": "contrastBorder",
       "scrollbar.track.border": "contrastBorder",
-      "icon.accent": "hotPink",
+      "icon.accent": "accent",
       "element.selection_background": "surface1",
       "editor.active_line.background": NONE,
       "editor.debugger_active_line.background": "warning 6%",
@@ -199,6 +199,9 @@ export const exceptions = {
     },
   },
 };
+
+// High contrast with a green accent: the same borders as "hc".
+exceptions.hcSpring = exceptions.hc;
 
 // Rainbow brackets and indent guides, then the other people in a shared project
 export const accents = ["mediumPurple", "yellow", "orchid", "spring", "periwinkle", "salmon"];
@@ -219,7 +222,7 @@ export const syntax = [
   ["success", "", ["string.special.path", "string.special.url"]],
 
   // Keywords. Words such as "and" and "typeof" count as control keywords.
-  ["hotPink", "italic", ["keyword", "preproc"]],
+  ["keywords", "italic", ["keyword", "preproc"]],
   ["mediumPurple", "", [
     "keyword.definition", "keyword.declaration", "keyword.function", "keyword.type",
   ]],
@@ -243,7 +246,7 @@ export const syntax = [
   ["periwinkle", "bold", ["title"]],
   ["yellow", "bold", ["emphasis.strong"]],
   ["mediumPurple", "italic", ["emphasis"]],
-  ["hotPink", "", ["punctuation.list_marker"]],
+  ["accent", "", ["punctuation.list_marker"]],
   ["subtext0", "", ["punctuation.markup", "punctuation.embedded", "text.literal", "link_uri"]],
   ["mediumPurple", "", ["link_text"]],
   ["success", "", ["diff.plus"]],
